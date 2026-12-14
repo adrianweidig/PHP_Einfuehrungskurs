@@ -1,0 +1,21 @@
+# PHP-Einführungskurs mit Übungen
+
+> PHP lernen mit deutschsprachigen Beispielen zu Variablen, Arrays, Kontrollstrukturen, Funktionen, Exceptions, Objektorientierung und Dateiverarbeitung.
+
+A German introduction to PHP with examples and exercises on control flow, arrays, exceptions, file handling and object-oriented programming.
+
+Die Projektpflege ruht seit dem 23.06.2023.
+
+## Einstieg
+
+- [Projektübersicht](https://raw.githubusercontent.com/adrianweidig/PHP_Einfuehrungskurs/master/README.md)
+- [Variablen und Operatoren](https://github.com/adrianweidig/PHP_Einfuehrungskurs/tree/master/Grundlagen)
+- [Programmablauf](https://github.com/adrianweidig/PHP_Einfuehrungskurs/tree/master/Kontrollstrukturen)
+- [Funktionen und Ausnahmen](https://github.com/adrianweidig/PHP_Einfuehrungskurs/tree/master/Funktionen_Exceptions)
+- [Objektorientierung](https://github.com/adrianweidig/PHP_Einfuehrungskurs/tree/master/OOP)
+- [Dateien](https://github.com/adrianweidig/PHP_Einfuehrungskurs/tree/master/Dateiverarbeitung)
+- [Übungen](https://github.com/adrianweidig/PHP_Einfuehrungskurs/tree/master/%C3%9Cbungsaufgaben)
+
+## Projekthinweise
+
+- [Lizenz](https://raw.githubusercontent.com/adrianweidig/PHP_Einfuehrungskurs/master/LICENSE)

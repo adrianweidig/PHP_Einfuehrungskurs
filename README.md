@@ -1,7 +1,12 @@
-# PHP-Einführungskurs
+# PHP-Einführungskurs mit Übungen
 
-> ab 23.06.2023 keine Änderungen mehr - aktueller Freeze-Zustand und keine weitere Bearbeitung
+> **Pflegestatus** · Die Projektpflege ruht seit dem 23.06.2023.
 
+PHP lernen mit deutschsprachigen Beispielen zu Variablen, Arrays, Kontrollstrukturen, Funktionen, Exceptions, Objektorientierung und Dateiverarbeitung.
+
+**English** · A German introduction to PHP with examples and exercises on control flow, arrays, exceptions, file handling and object-oriented programming.
+
+[Variablen und Operatoren](Grundlagen) · [Programmablauf](Kontrollstrukturen) · [Funktionen und Ausnahmen](Funktionen_Exceptions) · [llms.txt](llms.txt)
 
 Git-Repo dient zum Abgleich eigener Lösungen und zukünftiger Wiederholung und persönlicher Retrospektive.
 
